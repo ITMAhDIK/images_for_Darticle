@@ -1,0 +1,5 @@
+Checked: all SVGs parse and use only approved hex values; favicon.ico holds 16/32/48; logo PNG corners transparent; Apple/Android icons opaque; PDFs contain no raster images; required files present; primary and wordmark match the approved geometry.
+Loader: animates, and is still under reduced motion, in Chromium.
+Not tested: Firefox, Safari, real devices, EPS in design software, print colour.
+16 px: the D and quote read; the quote tail is faint.
+v2: quote centre measured on every colour wordmark PNG, within 0.3 units of the i stem centre. Other formats come from the same source.
